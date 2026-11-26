@@ -1,0 +1,102 @@
+{
+  "early_defaulters_not_yet_90": 148,
+  "healthy_customers": 4610,
+  "indicators": {
+    "dpd_current": {
+      "label": "أيام التأخير الحالية > 0",
+      "catches_early_defaulters_pct": 58.8,
+      "false_alarm_on_healthy_pct": 0.0,
+      "by_segment_pct": {
+        "chronic_late": 0.0,
+        "good": 0.0,
+        "gradual_default": 79.3,
+        "recovered": 0.0,
+        "sudden_default": 100.0
+      }
+    },
+    "late_count_last3": {
+      "label": "تأخر متكرر (2 من آخر 3 أقساط)",
+      "catches_early_defaulters_pct": 100.0,
+      "false_alarm_on_healthy_pct": 6.5,
+      "by_segment_pct": {
+        "chronic_late": 97.9,
+        "good": 0.0,
+        "gradual_default": 100.0,
+        "recovered": 19.2,
+        "sudden_default": 100.0
+      }
+    },
+    "partial_count_last3": {
+      "label": "سداد جزئي في آخر 3 أقساط",
+      "catches_early_defaulters_pct": 91.9,
+      "false_alarm_on_healthy_pct": 2.0,
+      "by_segment_pct": {
+        "chronic_late": 0.0,
+        "good": 0.0,
+        "gradual_default": 50.5,
+        "recovered": 28.8,
+        "sudden_default": 0.0
+      }
+    },
+    "payment_day_drift": {
+      "label": "تأخّر يوم السداد تدريجيًا",
+      "catches_early_defaulters_pct": 100.0,
+      "false_alarm_on_healthy_pct": 0.4,
+      "by_segment_pct": {
+        "chronic_late": 7.0,
+        "good": 0.0,
+        "gradual_default": 57.6,
+        "recovered": 0.0,
+        "sudden_default": 16.8
+      }
+    },
+    "failed_collection_last3": {
+      "label": "فشل التحصيل في آخر 3 أقساط",
+      "catches_early_defaulters_pct": 98.6,
+      "false_alarm_on_healthy_pct": 3.6,
+      "by_segment_pct": {
+        "chronic_late": 38.7,
+        "good": 0.0,
+        "gradual_default": 99.3,
+        "recovered": 22.6,
+        "sudden_default": 100.0
+      }
+    },
+    "broken_ptp_90d": {
+      "label": "وعد سداد مكسور (90 يوم)",
+      "catches_early_defaulters_pct": 68.9,
+      "false_alarm_on_healthy_pct": 4.2,
+      "by_segment_pct": {
+        "chronic_late": 51.4,
+        "good": 0.0,
+        "gradual_default": 65.1,
+        "recovered": 21.4,
+        "sudden_default": 72.6
+      }
+    },
+    "unreachable_90d": {
+      "label": "تعذّر التواصل (90 يوم)",
+      "catches_early_defaulters_pct": 97.3,
+      "false_alarm_on_healthy_pct": 3.1,
+      "by_segment_pct": {
+        "chronic_late": 41.2,
+        "good": 0.0,
+        "gradual_default": 87.8,
+        "recovered": 13.6,
+        "sudden_default": 86.3
+      }
+    },
+    "deferral_request_90d": {
+      "label": "طلب تأجيل أو إعادة جدولة (90 يوم)",
+      "catches_early_defaulters_pct": 57.4,
+      "false_alarm_on_healthy_pct": 0.8,
+      "by_segment_pct": {
+        "chronic_late": 0.0,
+        "good": 0.0,
+        "gradual_default": 50.2,
+        "recovered": 11.5,
+        "sudden_default": 0.0
+      }
+    }
+  }
+}

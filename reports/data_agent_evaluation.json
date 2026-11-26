@@ -1,0 +1,26 @@
+{
+  "customers_missing_city": {
+    "planted": 25,
+    "found": 25,
+    "recall": 1.0,
+    "extra_flagged": 0
+  },
+  "payments_negative_amount": {
+    "planted": 8,
+    "found": 8,
+    "recall": 1.0,
+    "extra_flagged": 0
+  },
+  "payments_duplicated_rows": {
+    "planted": 15,
+    "found": 15,
+    "recall": 1.0,
+    "extra_flagged": 0
+  },
+  "payments_paid_date_before_contract": {
+    "planted": 5,
+    "found": 5,
+    "recall": 1.0,
+    "extra_flagged": 0
+  }
+}

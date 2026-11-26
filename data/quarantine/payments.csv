@@ -1,0 +1,14 @@
+﻿payment_id,contract_id,installment_no,due_date,paid_date,amount_due,amount_paid,collection_attempt,quarantine_reason
+P0003483,K00247,5,2026-05-01,2025-03-27,1141.62,1141.62,نجح,payments_paid_before_contract_start; payments_paid_far_before_due
+P0009167,K00641,9,2026-04-01,2026-04-01,1448.13,-1448.13,نجح,payments_negative_amount
+P0013704,K00959,10,2026-06-01,2026-06-03,1408.85,-1408.85,نجح,payments_negative_amount
+P0014530,K01015,5,2026-06-01,2025-04-27,5653.0,5653.0,نجح,payments_paid_before_contract_start; payments_paid_far_before_due
+P0018882,K01323,6,2025-11-01,2025-11-01,2223.1,-2223.1,نجح,payments_negative_amount
+P0019966,K01402,3,2026-01-01,2026-01-02,4055.82,-4055.82,نجح,payments_negative_amount
+P0025944,K01829,15,2026-05-01,2025-03-27,1210.37,1210.37,نجح,payments_paid_far_before_due
+P0027254,K01919,1,2025-08-01,2025-08-01,2508.0,-2508.0,نجح,payments_negative_amount
+P0027328,K01923,16,2026-04-01,2025-02-25,4499.75,4499.75,نجح,payments_paid_far_before_due
+P0035241,K02487,17,2026-08-01,2026-08-01,1407.39,-1407.39,نجح,payments_negative_amount
+P0049449,K03489,4,2025-06-01,2025-06-01,4712.92,-4712.92,نجح,payments_negative_amount
+P0050636,K03570,12,2026-10-01,2026-10-03,2116.7,-2116.7,نجح,payments_negative_amount
+P0062701,K04432,5,2025-09-01,2024-07-28,2283.38,2283.38,نجح,payments_paid_before_contract_start; payments_paid_far_before_due

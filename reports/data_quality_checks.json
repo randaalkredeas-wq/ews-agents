@@ -1,0 +1,72 @@
+{
+  "as_of": "2026-10-31",
+  "rows_in": {
+    "customers": 5000,
+    "contracts": 5000,
+    "payments": 70837,
+    "collections": 10736
+  },
+  "rows_quarantined": {
+    "customers": 0,
+    "contracts": 0,
+    "payments": 13,
+    "collections": 0
+  },
+  "issues_found": [
+    {
+      "rule": "customers_missing_city",
+      "table": "customers",
+      "severity": "low",
+      "count": 25,
+      "description": "قيمة ناقصة في الحقل city",
+      "action": "تعبئة بـ 'غير محدد'"
+    },
+    {
+      "rule": "payments_exact_duplicate",
+      "table": "payments",
+      "severity": "medium",
+      "count": 15,
+      "description": "صف قسط مكرر بالكامل",
+      "action": "حذف النسخة المكررة"
+    },
+    {
+      "rule": "payments_negative_amount",
+      "table": "payments",
+      "severity": "high",
+      "count": 8,
+      "description": "مبلغ مسدد بالسالب",
+      "action": "عزل السجل (لا نخمن الإشارة الصحيحة)"
+    },
+    {
+      "rule": "payments_paid_before_contract_start",
+      "table": "payments",
+      "severity": "high",
+      "count": 3,
+      "description": "تاريخ سداد قبل بداية العقد",
+      "action": "عزل السجل"
+    },
+    {
+      "rule": "payments_paid_far_before_due",
+      "table": "payments",
+      "severity": "high",
+      "count": 5,
+      "description": "قسط مسدد قبل موعده بأكثر من شهر (خطأ تاريخ محتمل)",
+      "action": "عزل السجل"
+    }
+  ],
+  "checks_passed": [
+    "customers_missing_age",
+    "customers_missing_sector",
+    "customers_missing_monthly_income_at_origination",
+    "customers_missing_dbr_at_origination",
+    "customers_duplicate_id",
+    "customers_age_out_of_range",
+    "contracts_orphan_customer",
+    "contracts_non_positive_installment",
+    "payments_overpaid",
+    "payments_paid_after_as_of",
+    "payments_orphan_contract",
+    "collections_orphan_contract",
+    "collections_ptp_before_contact"
+  ]
+}

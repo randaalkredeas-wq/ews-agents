@@ -1,0 +1,85 @@
+{
+  "as_of": "2026-10-31",
+  "categories": {
+    "منخفض": 4437,
+    "متعثر": 242,
+    "متوسط": 199,
+    "مرتفع": 122
+  },
+  "sicr_candidates": 80,
+  "models_disagree": 30,
+  "backtest": {
+    "train": {
+      "as_of": "2026-06-30",
+      "contracts": 4917,
+      "defaults_3m": 118
+    },
+    "test_out_of_time": {
+      "as_of": "2026-07-31",
+      "contracts": 4864,
+      "defaults_3m": 106
+    },
+    "auc": {
+      "points": 0.927,
+      "ml": 0.935
+    },
+    "same_alert_volume": {
+      "alerts": 136,
+      "points_catch_pct": 61.3,
+      "points_precision_pct": 47.8,
+      "ml_catch_pct": 79.2,
+      "ml_precision_pct": 61.8
+    },
+    "ml_weights": {
+      "dpd_current": 0.81,
+      "late_count_last3": -0.3,
+      "partial_count_last3": 0.42,
+      "drift_days_per_month": 0.23,
+      "payment_day_drift": 0.14,
+      "failed_collection_last3": 0.45,
+      "broken_ptp_90d": -0.47,
+      "unreachable_90d": 0.46,
+      "deferral_request_90d": -0.06
+    }
+  },
+  "hidden_truth_check": {
+    "early_defaulters": 148,
+    "points_high": {
+      "catch_early_defaulters_pct": 82.4,
+      "false_alarm_healthy_pct": 0.0,
+      "flagged": 122
+    },
+    "points_high_or_medium": {
+      "catch_early_defaulters_pct": 100.0,
+      "false_alarm_healthy_pct": 3.8,
+      "flagged": 321
+    },
+    "ml_top_same_volume": {
+      "catch_early_defaulters_pct": 82.4,
+      "false_alarm_healthy_pct": 0.0,
+      "flagged": 122
+    },
+    "category_by_segment": {
+      "chronic_late": {
+        "متوسط": 105,
+        "مرتفع": 0,
+        "منخفض": 138
+      },
+      "good": {
+        "متوسط": 0,
+        "مرتفع": 0,
+        "منخفض": 4044
+      },
+      "gradual_default": {
+        "متوسط": 26,
+        "مرتفع": 122,
+        "منخفض": 0
+      },
+      "recovered": {
+        "متوسط": 68,
+        "مرتفع": 0,
+        "منخفض": 255
+      }
+    }
+  }
+}
