@@ -22,13 +22,13 @@ Synthetic data -> 1. Data Agent -> 2. Analysis Agent -> 3. Scoring Agent -> 4. R
 
 ```bash
 pip install -r requirements.txt
-cp .env.example .env                  # add ANTHROPIC_API_KEY (and DATABASE_URL for Supabase)
+cp .env.example .env                  # add your AI provider API key (and DATABASE_URL for Supabase)
 python generate_data.py               # synthetic portfolio (skip if using Supabase)
 python run_pipeline.py --evaluate     # agents 1-4, stops before any action
 python -m agents.approval export      # then review in Excel and import
 ```
 
-Without an API key every agent still runs: Claude's parts fall back to template reports and rule-based actions.
+Without an API key every agent still runs: the AI parts fall back to template reports and rule-based actions.
 
 ## Headline results
 
@@ -87,7 +87,7 @@ Indicators use only data a lender records after disbursement: payments and colle
 
 ## Agent 1: Data Agent
 
-Checks the raw data, cleans what is safe to clean, and quarantines what it cannot trust instead of guessing a fix. Claude then writes a data-quality report for the risk officer.
+Checks the raw data, cleans what is safe to clean, and quarantines what it cannot trust instead of guessing a fix. The AI model then writes a data-quality report for the risk officer.
 
 ```bash
 cp .env.example .env          # add your keys
@@ -100,7 +100,7 @@ python -m agents.data_agent --source supabase --evaluate   # from Supabase
 | 18 quality checks | Python | Exact and auditable |
 | Cleaning: drop exact duplicates, fill missing city | Python | Safe, rule-based fixes |
 | Quarantine: negative amounts, impossible dates | Python | Never guess a correction on financial data |
-| Data-quality report in Arabic | Claude | Explains impact on default analysis and what the data owner should fix |
+| Data-quality report in Arabic | AI model | Explains impact on default analysis and what the data owner should fix |
 
 Outputs: `data/clean/`, `data/quarantine/`, `reports/data_quality_report.md`, `reports/data_agent_evaluation.json`.
 
@@ -117,7 +117,7 @@ The first version found only 4 of the 5 date errors: one payment was dated after
 
 ## Agent 2: Analysis Agent
 
-Computes early-warning indicators for every contract from post-disbursement data only, assigns the IFRS 9 stage from the DPD backstops, and builds the portfolio roll-rate matrix. Claude writes the portfolio analysis.
+Computes early-warning indicators for every contract from post-disbursement data only, assigns the IFRS 9 stage from the DPD backstops, and builds the portfolio roll-rate matrix. The AI model writes the portfolio analysis.
 
 ```bash
 python -m agents.analysis_agent --evaluate
@@ -173,7 +173,7 @@ Why the points model stays champion even though ML catches more: a credit decisi
 ## Agent 4: Reporting Agent
 
 1. Proposes an action for every high- and medium-risk customer from a fixed list: proactive contact, restructuring review, or monthly follow-up. Rules decide first.
-2. Claude reviews the 20 most important early cases and may change the action, but only within the allowed list and with a rationale. Any answer outside the rules is discarded (`tests/test_claude_guardrails.py`).
+2. The AI model reviews the 20 most important early cases and may change the action, but only within the allowed list and with a rationale. Any answer outside the rules is discarded (`tests/test_ai_guardrails.py`).
 3. Writes the executive report (`reports/executive_report.md`).
 4. Every recommendation is saved as pending approval.
 
